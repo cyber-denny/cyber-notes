@@ -1,0 +1,1 @@
+DAY 1 : Learned Github setup and SSH
